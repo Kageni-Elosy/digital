@@ -1,0 +1,95 @@
+
+=== DELIVERY SUBMISSION: 2026-03-12 10:09:11 ===
+POST data: {"farmer_id":"4","weight":"40","price":"30","add":"1"}
+Values - Farmer: [4], Weight: [40], Price: [30]
+Generated code: DL20260312100911185, Total: 1200
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260312100911185",":farmer_id":"4",":weight_kg":"40",":price_per_kg":"30"}
+SUCCESS! Inserted with ID: 3, Code: DL20260312100911185
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-12 10:15:33 ===
+POST data: {"farmer_id":"4","weight":"200","price":"300","add":"1"}
+Values - Farmer: [4], Weight: [200], Price: [300]
+Generated code: DL20260312101533643, Total: 60000
+Farmer Name: fine
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260312101533643",":farmer_id":"4",":farmer_name":"fine",":weight_kg":"200",":price_per_kg":"300"}
+SUCCESS! Inserted with ID: 4, Code: DL20260312101533643
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-12 10:31:04 ===
+POST data: {"farmer_id":"5","weight":"100","price":"20","add":"1"}
+Values - Farmer: [5], Weight: [100], Price: [20]
+Generated code: DL20260312103104217, Total: 2000
+Farmer Name: kageni elosy
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260312103104217",":farmer_id":"5",":farmer_name":"kageni elosy",":weight_kg":"100",":price_per_kg":"20"}
+SUCCESS! Inserted with ID: 5, Code: DL20260312103104217
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-12 12:00:31 ===
+POST data: {"farmer_id":"4","weight":"0.28","price":"0.02","add":"1"}
+Values - Farmer: [4], Weight: [0.28], Price: [0.02]
+Generated code: DL20260312120031696, Total: 0.0056
+Farmer Name: fine
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260312120031696",":farmer_id":"4",":farmer_name":"fine",":weight_kg":"0.28",":price_per_kg":"0.02"}
+SUCCESS! Inserted with ID: 6, Code: DL20260312120031696
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-13 07:29:31 ===
+POST data: {"farmer_id":"10","weight":"0.01","price":"0.08","add":"1"}
+Values - Farmer: [10], Weight: [0.01], Price: [0.08]
+Generated code: DL20260313072931896, Total: 0.0008
+Farmer Name: dennis
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260313072931896",":farmer_id":"10",":farmer_name":"dennis",":weight_kg":"0.01",":price_per_kg":"0.08"}
+SUCCESS! Inserted with ID: 7, Code: DL20260313072931896
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-16 19:14:50 ===
+POST data: {"farmer_id":"6","weight":"0.04","price":"0.02","add":"1"}
+Values - Farmer: [6], Weight: [0.04], Price: [0.02]
+Generated code: DL20260316191450404, Total: 0.0008
+Farmer Name: kageni elosy
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260316191450404",":farmer_id":"6",":farmer_name":"kageni elosy",":weight_kg":"0.04",":price_per_kg":"0.02"}
+SUCCESS! Inserted with ID: 8, Code: DL20260316191450404
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-17 08:21:16 ===
+POST data: {"farmer_id":"5","weight":"0.01","price":"0.01","add":"1"}
+Values - Farmer: [5], Weight: [0.01], Price: [0.01]
+Generated code: DL20260317082116339, Total: 0.0001
+Farmer Name: kageni elosy
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260317082116339",":farmer_id":"5",":farmer_name":"kageni elosy",":weight_kg":"0.01",":price_per_kg":"0.01"}
+SUCCESS! Inserted with ID: 9, Code: DL20260317082116339
+Redirecting to dashboard
+
+=== DELIVERY SUBMISSION: 2026-03-17 08:28:33 ===
+POST data: {"farmer_id":"4","weight":"0.09","price":"0.08","add":"1"}
+Values - Farmer: [4], Weight: [0.09], Price: [0.08]
+Generated code: DL20260317082833328, Total: 0.0072
+Farmer Name: fine
+SQL: INSERT INTO deliveries (delivery_code, farmer_id, farmer_name, weight_kg, price_per_kg, delivery_date) 
+                    VALUES (:delivery_code, :farmer_id, :farmer_name, :weight_kg, :price_per_kg, CURDATE())
+Query prepared
+Parameters: {":delivery_code":"DL20260317082833328",":farmer_id":"4",":farmer_name":"fine",":weight_kg":"0.09",":price_per_kg":"0.08"}
+SUCCESS! Inserted with ID: 10, Code: DL20260317082833328
+Redirecting to dashboard

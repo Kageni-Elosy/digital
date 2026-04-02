@@ -1,0 +1,56 @@
+
+=== FORM SUBMISSION: 2026-03-12 09:51:34 ===
+POST data: {"name":"fine","contact":"0712345678","location":"Kisumu","add":"1"}
+Session user: eng
+Raw values - Name: [fine], Contact: [0712345678], Location: [Kisumu]
+Generated code: FM20260312095134244, Date: 2026-03-12
+SUCCESS: Inserted farmer with ID: 4, Code: FM20260312095134244
+REDIRECTING TO DASHBOARD
+
+=== FORM SUBMISSION: 2026-03-12 09:52:29 ===
+POST data: {"name":"kageni elosy","contact":"0712345678","location":"Ruiru","add":"1"}
+Session user: eng
+Raw values - Name: [kageni elosy], Contact: [0712345678], Location: [Ruiru]
+Generated code: FM20260312095229355, Date: 2026-03-12
+SUCCESS: Inserted farmer with ID: 5, Code: FM20260312095229355
+REDIRECTING TO DASHBOARD
+
+=== FORM SUBMISSION: 2026-03-12 11:58:34 ===
+POST data: {"name":"kageni elosy","contact":"0712345678","location":"Ruiru","add":"1"}
+Session user: eng
+Raw values - Name: [kageni elosy], Contact: [0712345678], Location: [Ruiru]
+Generated code: FM20260312115834708, Date: 2026-03-12
+SUCCESS: Inserted farmer with ID: 6, Code: FM20260312115834708
+REDIRECTING TO DASHBOARD
+
+=== FORM SUBMISSION: 2026-03-12 19:44:50 ===
+POST data: {"name":"Lovesaizo","contact":"0790078579","location":"samburu","add":"1"}
+Session user: kageni
+Raw values - Name: [Lovesaizo], Contact: [0790078579], Location: [samburu]
+Generated code: FM20260312194450211, Date: 2026-03-12
+SUCCESS: Inserted farmer with ID: 8, Code: FM20260312194450211
+REDIRECTING TO DASHBOARD
+
+=== FORM SUBMISSION: 2026-03-13 07:03:13 ===
+POST data: {"name":"keziah","contact":"0799977665","location":"meru","add":"1"}
+Session user: kageni
+Raw values - Name: [keziah], Contact: [0799977665], Location: [meru]
+Generated code: FM20260313070313470, Date: 2026-03-13
+SUCCESS: Inserted farmer with ID: 9, Code: FM20260313070313470
+REDIRECTING TO DASHBOARD
+
+=== FORM SUBMISSION: 2026-03-13 07:27:55 ===
+POST data: {"name":"dennis","contact":"079995557","location":"kiambu","add":"1"}
+Session user: kageni
+Raw values - Name: [dennis], Contact: [079995557], Location: [kiambu]
+Generated code: FM20260313072755800, Date: 2026-03-13
+SUCCESS: Inserted farmer with ID: 10, Code: FM20260313072755800
+REDIRECTING TO DASHBOARD
+
+=== FORM SUBMISSION: 2026-03-18 20:35:22 ===
+POST data: {"name":"RAY","contact":"07889427329","location":"EMBAKASI","add":"1"}
+Session user: kageni
+Raw values - Name: [RAY], Contact: [07889427329], Location: [EMBAKASI]
+Generated code: FM20260318203522807, Date: 2026-03-18
+SUCCESS: Inserted farmer with ID: 14, Code: FM20260318203522807
+REDIRECTING TO DASHBOARD

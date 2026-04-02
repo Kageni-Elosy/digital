@@ -1,0 +1,19 @@
+{
+  "name": "maize-record-system",
+  "version": "1.0.0",
+  "description": "Digital Maize Record Keeping System for farmers",
+  "scripts": {
+    "start": "php -S localhost:8000"
+  },
+  "keywords": [
+    "maize",
+    "agriculture",
+    "record-keeping",
+    "farm-management"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "php": ">=8.0"
+  }
+}

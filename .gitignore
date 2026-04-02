@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Dependencies
+node_modules/
+composer.lock
+
+# Build
+dist/
+build/
+
+# MySQL
+*.sql.bak
+
+# PHP Compiler (if included)
+php compiler/
+
+# Cache
+.cache/
+temp/
+
+# Sensitive files
+*.key
+*.pem

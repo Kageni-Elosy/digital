@@ -1,0 +1,23 @@
+{
+  "framework": "php",
+  "functions": {
+    "api/**/*.php": {
+      "runtime": "php-8.3"
+    },
+    "**.php": {
+      "runtime": "php-8.3"
+    }
+  },
+  "routes": [
+    {
+      "src": "/(.*)",
+      "dest": "/$1.php"
+    }
+  ],
+  "env": {
+    "DB_HOST": "@db_host",
+    "DB_DATABASE": "@db_database",
+    "DB_USERNAME": "@db_username",
+    "DB_PASSWORD": "@db_password"
+  }
+}
